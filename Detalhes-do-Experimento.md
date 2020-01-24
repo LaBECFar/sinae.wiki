@@ -1,6 +1,6 @@
 Os experimentos nesse projeto são agrupamentos de análises realizadas em períodos diferentes com o objetivo de examinar resultados de substancias em parasitas.
 
-Essa tela exibe as informações do experimento e a listagem de análises vinculadas ao experimento.
+Essa tela exibe as informações do experimento e uma listagem com todas as análises vinculadas ao experimento.
 
 <img src="/anselmobattisti/sinae/raw/master/docs/app/experimento.png" width="360" alt="Tela de Detalhes do Experimento">
 
