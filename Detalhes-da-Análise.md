@@ -1,0 +1,17 @@
+<img src="/anselmobattisti/sinae/blob/master/docs/app/analise.png" width="360" alt="Tela de análise">
+
+## Detalhes
+### Tempo da coleta
+Cada análise de um experimento sera realizada em um período de tempo diferente das outras também do mesmo experimento, essa informação é usada pelo usuário para identificar cada análise.
+### Placa
+### Data da coleta
+### FPS
+Quantos frames foram extraídos por segundo do vídeo enviado no cadastro da análise.
+### Frames
+Total de frames gerados para essa análise.
+
+## Ações
+### Ver Frame
+Ao tocar em um frame na listagem o usuário será encaminhado para a tela em que o frame tocado é exibido.
+### Upload de Frames
+Na ActionBar (barra de ações no topo) o botão de upload iniciara o upload para o servidor de cada frame separadamente. Após enviar os frames, para dar continuidade no experimento deve-se acessar o sistema web.
