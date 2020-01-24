@@ -1,0 +1,16 @@
+Os experimentos nesse projeto são agrupamentos de análises realizadas em períodos diferentes com o objetivo de examinar resultados de substancias em parasitas.
+
+Essa tela exibe as informações do experimento e a listagem de análises vinculadas ao experimento.
+
+<img src="/anselmobattisti/sinae/raw/master/docs/app/experimento.png" width="360" alt="Tela de Detalhes do Experimento">
+
+## Ações
+
+### Adicionar Análise
+O botão flutuante no final da tela ao ser clicado envia o usuário para a tela de criação de uma nova análise.
+
+### Detalhes da Análise
+Ao tocar em uma análise na listagem o usuário será encaminhado para a tela de detalhes da análise tocada.
+
+### Remover Análise
+Segurando o toque em um ou mais items da listagem vai selecionar os mesmos e exibir na ActionBar (barra de ações no topo) a opção para remover as análises selecionadas.
