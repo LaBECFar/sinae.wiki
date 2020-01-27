@@ -10,7 +10,7 @@ Essa tela exibe as informações do experimento e uma listagem com todas as aná
 O botão flutuante no final da tela ao ser clicado envia o usuário para a tela de criação de uma nova análise.
 
 ### Detalhes da Análise
-Ao tocar em uma análise na listagem o usuário será encaminhado para a tela de detalhes da análise tocada.
+Ao tocar em uma análise na listagem o usuário será encaminhado para a tela de [Detalhes da Análise](/LaBECFar/sinae/wiki/Detalhes-da-Análise) tocada.
 
 ### Remover Análise
 Segurando o toque em um ou mais items da listagem vai selecionar os mesmos e exibir na ActionBar (barra de ações no topo) a opção para remover as análises selecionadas.
