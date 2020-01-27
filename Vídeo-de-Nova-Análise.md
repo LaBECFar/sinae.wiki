@@ -5,24 +5,26 @@ Nessa Activity o usuário deve definir o tempo de vídeo de cada um dos quadrant
 
 
 ## Campos / Inputs
-### Q1 - Início e Fim
-Início: Tempo inicial em que o quadrante 1 da placa é exibido no vídeo.
-
-Fim: Tempo final que o quadrante 1 da placa é exibido no vídeo.
-### Q2 - Início e Fim
-Início: Tempo inicial em que o quadrante 2 da placa é exibido no vídeo.
-
-Fim: Tempo final que o quadrante 2 da placa é exibido no vídeo.
-### Q3 - Início e Fim
-Início: Tempo inicial em que o quadrante 3 da placa é exibido no vídeo.
-
-Fim: Tempo final que o quadrante 3 da placa é exibido no vídeo.
-### Q4 - Início e Fim
-Início: Tempo inicial em que o quadrante 4 da placa é exibido no vídeo.
-
-Fim: Tempo final que o quadrante 4 da placa é exibido no vídeo.
-
-
+### Q1 (Quadrante 1)
+|Campo|Descrição|
+|---|---|
+|Início|Tempo inicial do quadrante 1|
+|Fim|Tempo final que o quadrante 1|
+### Q2 (Quadrante 2)
+|Campo|Descrição|
+|---|---|
+|Início|Tempo inicial do quadrante 2|
+|Fim|Tempo final que o quadrante 2|
+### Q3 (Quadrante 3)
+|Campo|Descrição|
+|---|---|
+|Início|Tempo inicial do quadrante 3|
+|Fim|Tempo final que o quadrante 3|
+### Q4 (Quadrante 4)
+|Campo|Descrição|
+|---|---|
+|Início|Tempo inicial do quadrante 4|
+|Fim|Tempo final que o quadrante 4|
 ## Ações
 ### Controles de vídeo
 O player onde o vídeo pode ser visualizado possui alguns botões que permitem ao usuário iniciar o vídeo, pausar, ir ao final e etc.
