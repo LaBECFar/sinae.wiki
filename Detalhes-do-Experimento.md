@@ -4,6 +4,12 @@ Essa tela exibe as informações do experimento e uma listagem com todas as aná
 
 <img src="/anselmobattisti/sinae/raw/master/docs/app/experimento.png" width="360" alt="Tela de Detalhes do Experimento">
 
+## Detalhes
+|Label|Descrição|
+|---|---|
+|Título|Nome legível dado ao experimento para facilitar identificação em listagens|
+|Código|O código único do experimento, usado como chave para identificação|
+|Analises|Listagem de análises vinculadas ao experimento|
 ## Ações
 
 ### Adicionar Análise
