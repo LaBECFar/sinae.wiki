@@ -1,7 +1,7 @@
 Nessa Activity o usuário deve definir o tempo de vídeo de cada um dos quadrantes da placa usada na análise do experimento. Após definidos os quadrantes o usuário poderá salvar a nova análise, o que iniciará a extração dos frames do vídeo.
 
-<img src="/anselmobattisti/sinae/blob/master/docs/app/analise-video.png" width="360" alt="Tela de vídeo de nova análise"> 
- <img src="/anselmobattisti/sinae/blob/master/docs/app/extracao-frames.png" width="360" alt="Tela de vídeo de nova análise">
+<img src="/anselmobattisti/sinae/blob/master/docs/app/analise-video.png" width="340" alt="Tela de vídeo de nova análise"> 
+ <img src="/anselmobattisti/sinae/blob/master/docs/app/extracao-frames.png" width="340" alt="Tela de vídeo de nova análise">
 
 
 ## Campos / Inputs
