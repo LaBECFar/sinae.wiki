@@ -1,14 +1,13 @@
 <img src="/anselmobattisti/sinae/blob/master/docs/app/analise.png" width="360" alt="Tela de análise">
 
 ## Detalhes
-### Tempo da coleta
-Cada análise de um experimento sera realizada em um período de tempo diferente das outras também do mesmo experimento, essa informação é usada pelo usuário para identificar cada análise.
-### Placa
-### Data da coleta
-### FPS
-Quantos frames foram extraídos por segundo do vídeo enviado no cadastro da análise.
-### Frames
-Total de frames gerados para essa análise.
+|Label|Descrição|
+|---|---|
+|Tempo/Título|Cada análise de um experimento sera realizada em um período de tempo diferente das outras também do mesmo experimento, essa informação é usada pelo usuário para identificar cada análise.|
+|Placa|Nome ou código identificador da placa usada na análise|
+|Data da coleta|Dia em que o vídeo da análise foi gravado|
+|FPS|Quantos frames foram extraídos por segundo do vídeo enviado no cadastro da análise.|
+|Frames|Total de frames gerados para essa análise|
 
 ## Ações
 ### Ver Frame
