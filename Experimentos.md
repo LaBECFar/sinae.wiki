@@ -12,4 +12,5 @@ Na barra do topo existe a opção com um icone de engrenagem, onde ao acionar ir
 Ao tocar em algum item da listam de experimentos o usuário sera encaminhado para a tela de [Detalhes do Experimento](/LaBECFar/sinae/wiki/Detalhes-do-Experimento).
 ### Novo Experimento
 No canto inferior o botão flutuante com um simbolo de adição (+) ao ser acionado encaminha o usuário para a tela cadastro de de [Novo Experimento](/LaBECFar/sinae/wiki/Novo-Experimento).
-
+### Remover Experimento
+Segurando o toque em um ou mais items da listagem vai selecionar os mesmos e exibir na ActionBar (barra de ações no topo) a opção para remover os experimentos selecionados.
