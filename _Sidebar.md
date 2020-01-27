@@ -4,6 +4,7 @@
 [Experimentos](/LaBECFar/sinae/wiki/Experimentos)<br>
 [Novo Experimento](/LaBECFar/sinae/wiki/Novo-Experimento)<br>
 [Detalhes do Experimento](/LaBECFar/sinae/wiki/Detalhes-do-Experimento)<br>
+[Nova Análise](/LaBECFar/sinae/wiki/Nova-Analise)<br>
 [Detalhes da Análise](/LaBECFar/sinae/wiki/Detalhes-da-Análise)<br>
 [Vídeo de Nova Análise](/LaBECFar/sinae/wiki/V%C3%ADdeo-de-Nova-An%C3%A1lise)<br>
 
