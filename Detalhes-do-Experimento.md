@@ -7,7 +7,7 @@ Essa tela exibe as informações do experimento e uma listagem com todas as aná
 ## Ações
 
 ### Adicionar Análise
-O botão flutuante no final da tela ao ser clicado envia o usuário para a tela de criação de uma nova análise.
+O botão flutuante no final da tela ao ser clicado envia o usuário para a tela de criação de uma [Nova Análise](/LaBECFar/sinae/wiki/Nova-Análise).
 
 ### Detalhes da Análise
 Ao tocar em uma análise na listagem o usuário será encaminhado para a tela de [Detalhes da Análise](/LaBECFar/sinae/wiki/Detalhes-da-Análise) tocada.
