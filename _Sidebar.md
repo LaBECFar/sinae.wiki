@@ -7,6 +7,7 @@
 [Nova Análise](/LaBECFar/sinae/wiki/Nova-Análise)<br>
 [Detalhes da Análise](/LaBECFar/sinae/wiki/Detalhes-da-Análise)<br>
 [Vídeo de Nova Análise](/LaBECFar/sinae/wiki/V%C3%ADdeo-de-Nova-An%C3%A1lise)<br>
+[Frame](/LaBECFar/sinae/wiki/Frame)<br>
 
 
 # Cliente Web
