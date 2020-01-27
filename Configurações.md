@@ -1,6 +1,6 @@
 As configurações gerais do aplicativo são definidas nessa tela/activity.
 
-<img src="/anselmobattisti/sinae/blob/master/docs/app/configuracoes.png" width="360" alt="Tela de configurações">
+<img src="https://github.com/LaBECFar/sinae/blob/master/docs/app/configuracoes.png" width="360" alt="Tela de configurações">
 
 ## Campos / Inputs
 
