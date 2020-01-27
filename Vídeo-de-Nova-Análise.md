@@ -23,7 +23,7 @@ Fim: Tempo final que o quadrante 4 da placa é exibido no vídeo.
 
 
 ## Ações
-### Controle de vídeo
+### Controles de vídeo
 O player onde o vídeo pode ser visualizado possui alguns botões que permitem ao usuário iniciar o vídeo, pausar, ir ao final e etc.
 ### Selecionar Tempo
 Ao clicar nesse botão o primeiro campo vazio de definição de tempo de quadrante encontrado terá automaticamente seu valor atribuído com a duração atual do vídeo.
