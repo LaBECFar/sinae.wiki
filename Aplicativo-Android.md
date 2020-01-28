@@ -8,6 +8,12 @@ Para a persistência de dados local foi utilizada a biblioteca **Room**, que for
 ## Conexão com a API
 A troca de informações que ocorre entre o servidor via API e o aplicativo são feitas utilizando a biblioteca **Retrofit 2**.
 
+## Extração de Frames
+Com o intuito de diminuir as possibilidades de problemas ao enviar um vídeo diretamente ao servidor, a extração dos frames dos vídeos é feita no aplicativo, após a extração os frames são enviados separadamente para o servidor.
+
+Para extrair imagens dos vídeos foi utilizada no aplicativo as bibliotecas **ExoPlayer2** para o controle do player e a biblioteca **MediaMetadataRetriever** para converter um momento do vídeo em imagem.
+
+
 ## Telas
 Mais informações de como o aplicativo funciona podem ser encontradas nas respectivas páginas de cada tela.
 * [Configurações](/LaBECFar/sinae/wiki/Configura%C3%A7%C3%B5es)<br>
