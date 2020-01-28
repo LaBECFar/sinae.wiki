@@ -15,7 +15,6 @@ Authorization: Bearer Token</pre>
 
 ## Nova Análise
 <pre><b>POST /analise</b>
-Authorization: Bearer Token
 Body: fps, codigoExperimento, tempo, dataColeta</pre>
 
 
