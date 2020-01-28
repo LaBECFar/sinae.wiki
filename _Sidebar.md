@@ -1,5 +1,5 @@
 # APP Android
-
+[Sobre](/LaBECFar/sinae/wiki/Aplicativo-Android)
 [Configurações](/LaBECFar/sinae/wiki/Configura%C3%A7%C3%B5es)<br>
 [Experimentos](/LaBECFar/sinae/wiki/Experimentos)<br>
 [Novo Experimento](/LaBECFar/sinae/wiki/Novo-Experimento)<br>
