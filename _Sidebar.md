@@ -17,5 +17,6 @@
 ## API
 [Informações](/LaBECFar/sinae/wiki/API)<br>
 [Experimentos](/LaBECFar/sinae/wiki/API-Experimentos)<br>
-[Análises](/LaBECFar/sinae/wiki/API-Análises)
-[Frames](/LaBECFar/sinae/wiki/API-Frames)
+[Análises](/LaBECFar/sinae/wiki/API-Análises)<br>
+[Frames](/LaBECFar/sinae/wiki/API-Frames)<br>
+[Usuários](/LaBECFar/sinae/wiki/API-Usuarios)<br>
