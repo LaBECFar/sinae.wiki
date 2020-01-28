@@ -25,9 +25,11 @@ Body: name, email, password, isAdmin</pre>
 
 
 ## Detalhes do Usuários
-<pre><b>GET /analise/{id}</b>
+<pre><b>GET /user/{id}</b>
 Authorization: Bearer Token</pre>
-
+Detalhes por e-mail:
+<pre><b>GET /user/email/{email}</b>
+Authorization: Bearer Token</pre>
 
 ## Atualizar Usuário
 <pre><b>PUT /user/{id}</b>
