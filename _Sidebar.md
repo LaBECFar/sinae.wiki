@@ -1,7 +1,7 @@
 # SINAE
 [Sobre o Projeto](/LaBECFar/sinae/wiki/)
 
-# APP Android
+## APP Android
 [Informações](/LaBECFar/sinae/wiki/Aplicativo-Android)<br>
 [Configurações](/LaBECFar/sinae/wiki/Configura%C3%A7%C3%B5es)<br>
 [Experimentos](/LaBECFar/sinae/wiki/Experimentos)<br>
@@ -12,7 +12,7 @@
 [Vídeo de Nova Análise](/LaBECFar/sinae/wiki/V%C3%ADdeo-de-Nova-An%C3%A1lise)<br>
 [Frame](/LaBECFar/sinae/wiki/Frame)<br>
 
-# Cliente Web
+## Cliente Web
 
-# API
+## API
 [Informações](/LaBECFar/sinae/wiki/API)
