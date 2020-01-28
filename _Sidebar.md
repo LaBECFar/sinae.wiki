@@ -1,5 +1,5 @@
 # SINAE
-[Sobre o Projeto](/LaBECFar/sinae/wiki/Sobre-o-Projeto)
+[Sobre o Projeto](/LaBECFar/sinae/wiki/)
 
 # APP Android
 [Informações](/LaBECFar/sinae/wiki/Aplicativo-Android)<br>
