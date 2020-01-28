@@ -1,21 +1,41 @@
 ## Listagem de Experimentos
-<pre>GET /experimento</pre>
+`GET /experimento`<br>
 Authorization: Bearer Token
+
+***
 
 ## Novo Experimento
-<pre>POST /experimento</pre>
-Authorization: Bearer Token<br>
-Body: codigo, label
-
-## Detalhes do Experimento
-<pre>GET /experimento/{id}</pre>
+`POST /experimento`<br>
 Authorization: Bearer Token
 
-## Atualizar Experimento
-<pre>PUT /experimento/{id}</pre>
+|Body|Descrição|
+|---|---|
+|codigo|Código de um experimento|
+|label|Título para identificar experimento|
+
+***
+
+## Detalhes do Experimento
+`GET /experimento/{id}`<br>
 Authorization: Bearer Token<br>
-Body: codigo, label
+
+`GET /experimento/codigo/{codigo}`
+
+
+***
+
+## Atualizar Experimento
+`PUT /experimento/{id}`<br>
+Authorization: Bearer Token<br>
+
+|Body|Descrição|
+|---|---|
+|codigo|Código de um experimento|
+|label|Título para identificar experimento|
+
+***
+
 
 ## Remover Experimento
-<pre>DELETE /experimento/{id}</pre>
+`DELETE /experimento/{id}`<br>
 Authorization: Bearer Token
