@@ -17,7 +17,7 @@
 [Experimentos](/LaBECFar/sinae/wiki/WebClient-Experimentos)<br>
 [Novo Experimento](/LaBECFar/sinae/wiki/WebClient-Novo-Experimento)<br>
 [Análises](/LaBECFar/sinae/wiki/WebClient-Análises)<br>
-[Detalhes da Análise](/LaBECFar/sinae/wiki/WebClient-Análises)<br>
+[Detalhes da Análise](/LaBECFar/sinae/wiki/WebClient-Detalhes-da-Análise)<br>
 [Usuários](/LaBECFar/sinae/wiki/WebClient-Usuários)<br>
 [Novo Usuário](/LaBECFar/sinae/wiki/WebClient-Novo-Usuário)<br>
 
