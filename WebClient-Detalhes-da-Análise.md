@@ -20,7 +20,7 @@ Inicia o download de todos os frames. Habilitado após upload dos frames pelo ap
 Inicia o download de todos os poços já extraídos. Habilitado após extração de poços de todos os quadrantes.
 
 ### Exportar CSV
-Inicia o download de todos os poços já extraídos. Habilitado após extração de poços de todos os quadrantes.
+Inicia o download do arquivo CSV com as informações usadas no CellProfiller. Habilitado após extração de poços de todos os quadrantes.
 
 ### Voltar
 Encaminha o usuário para a tela de listagem de [Análises](/LaBECFar/sinae/wiki/WebClient-Análises).
