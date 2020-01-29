@@ -1,0 +1,26 @@
+<img src="/anselmobattisti/sinae/raw/master/docs/web-client/analise-detalhes.png" alt="Tela de Detalhes da Análise">
+
+## Detalhes
+|Label|Descrição|
+|---|---|
+|Data Coleta|Dia em que o vídeo da análise foi gravado|
+|Tempo|Momento de criação da análise relativo ao inicio do experimento|
+|Placa|Identificação da placa em que a análise foi feita|
+|Total de Frames|Número de frames extraídos do vídeo|
+|Frames já Processados|Número de frames que já tiveram seus poços extraídos|
+
+## Ações
+### Extrair Poços
+Encaminha o usuário para iniciar a extração de poços de um quadrante, onde o usuário deve informar a localização dos poços de cada quadrante.
+
+### Download de Frames
+Inicia o download de todos os frames. Habilitado após upload dos frames pelo aplicativo móvel.
+
+### Download de Poços
+Inicia o download de todos os poços já extraídos. Habilitado após extração de poços de todos os quadrantes.
+
+### Exportar CSV
+Inicia o download de todos os poços já extraídos. Habilitado após extração de poços de todos os quadrantes.
+
+### Voltar
+Encaminha o usuário para a tela de listagem de [Análises](/LaBECFar/sinae/wiki/WebClient-Análises).
