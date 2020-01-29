@@ -11,7 +11,7 @@ Nessa tela são exibidos todos os experimentos criados pelo usuário.
 
 ## Ações
 ### Novo Experimento
-O botão para criar um novo experimento ao ser clicado encaminha o usuário para a tela de [Novo Experimento](/LaBECFar/sinae/wiki/Web-client-Novo-Experimento).
+O botão para criar um novo experimento ao ser clicado encaminha o usuário para a tela de [Novo Experimento](/LaBECFar/sinae/wiki/WebClient-Novo-Experimento).
 
 ### Editar Experimento
 O botão azul nas opções de cada item da listagem serve para editar o experimento, ao ser clicado encaminha o usuário para a tela de Edição de Experimento.
@@ -20,4 +20,4 @@ O botão azul nas opções de cada item da listagem serve para editar o experime
 Ao clicar no botão vermelho com o ícone de uma lixeira nas opções dos itens da listagem é exibido um alerta para o usuário confirmar se deseja confirmar exclusão do item.
 
 ### Ver Análises
-Clicar nesse botão encaminha o usuário para a tela de [Análises](/LaBECFar/sinae/wiki/Web-client-Analises), onde o usuário pode ver todas as análises vinculadas com esse experimento.
+Clicar nesse botão encaminha o usuário para a tela de [Análises](/LaBECFar/sinae/wiki/WebClient-Analises), onde o usuário pode ver todas as análises vinculadas com esse experimento.
