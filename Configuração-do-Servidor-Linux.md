@@ -1,4 +1,4 @@
-# Instalar o Ubuntu (19.10 recomendado)
+Instalar o Ubuntu (19.10 recomendado)
 
 ## Install Docker
 Short writeup from the [documentation](https://docs.docker.com/install/)
