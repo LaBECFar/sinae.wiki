@@ -4,6 +4,12 @@
 
 [Configuração Servidor Linux](/LaBECFar/sinae/wiki/Configuração-do-Servidor-Linux) 
 
+## Baixar Arquivos
+
+```
+git clone https://github.com/LaBECFar/sinae.git sinae/
+```
+
 ## Android APP
 Para instalar o aplicativo em um dispositivo móvel siga os passos abaixo:
 *  Acesse as configurações do dispositivo
