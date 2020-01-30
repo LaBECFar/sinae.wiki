@@ -15,7 +15,7 @@ Para instalar o aplicativo em um dispositivo móvel siga os passos abaixo:
 > 1. Selecione o menu **Aplicativos e notificações**
 > 2. Acesse o menu **Instalar aplicativos desconhecidos**
 > 3. De permissão ao aplicativo usado para download do APK (Ex: Google Chrome)
-* Faça o download do instalador ( [Clique aqui para baixar](/LaBECFar/sinae/app/dist/sinae.apk) )
+* Faça o download do instalador ( [Clique aqui para baixar](/LaBECFar/sinae/raw/master/app/dist/sinae.apk) )
 * Execute o instalador e confirme a instalação
 
 ## API
