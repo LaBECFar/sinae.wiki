@@ -2,7 +2,7 @@
 
 ## Instalação da Máquina Virtual 
 
-* Instale o Ubuntu 19.10
+[Configuração Servidor Linux](/LaBECFar/sinae/wiki/Configuração-do-Servidor-Linux) 
 
 ## Android APP
 Para instalar o aplicativo em um dispositivo móvel siga os passos abaixo:
