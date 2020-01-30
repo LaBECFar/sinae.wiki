@@ -1,5 +1,6 @@
 # SINAE
 [Sobre o Projeto](/LaBECFar/sinae/wiki/)
+[Instalação](/LaBECFar/sinae/wiki/Instalação)
 
 ## Aplicativo
 [Informações](/LaBECFar/sinae/wiki/Aplicativo-Android)<br>
