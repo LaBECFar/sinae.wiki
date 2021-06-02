@@ -31,3 +31,8 @@ Body: experimentoCodigo, analiseId, tempoMilis, quadrante, frame
 ## Remover Frame
 <pre><b>DELETE /frame/{id}</b>
 Authorization: Bearer Token</pre>
+
+
+## Imagem em base64
+Retorna a imagem do frame como string base64
+<pre><b>GET /frame/image/:id</b></pre>
