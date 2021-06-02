@@ -28,3 +28,4 @@
 [Análises](/LaBECFar/sinae/wiki/API-Análises)<br>
 [Frames](/LaBECFar/sinae/wiki/API-Frames)<br>
 [Usuários](/LaBECFar/sinae/wiki/API-Usuarios)<br>
+[Configurações](/LaBECFar/sinae/wiki/API-Configura%C3%A7%C3%B5es)<br>
