@@ -1,4 +1,4 @@
-# Permissão de Pasta
+## Permissão de Pasta
 
 Caso ocorra erro de permissão de arquivos, como por exemplo o erro abaixo:
 
@@ -32,3 +32,11 @@ No caso do erro acima o comando ficaria:
 ```
 sudo chown -R lab1:lab1 /usr/uploads/experimentos/DQnqDI9TG/Placa_1_Int_3s/
 ```
+
+
+## Metadados Não Exportados
+
+Caso após a execução da motilidade o arquivo gerado não esteja com os metadados os problemas mais comuns são:
+
+1 - O código do experimento não está cadastrado corretamente na placa
+2 - A placa não foi salva, caso você modifique uma placa é necessário apenas o botão salvar no canto superior direito
