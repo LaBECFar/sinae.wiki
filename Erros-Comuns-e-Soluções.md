@@ -2,7 +2,7 @@
 
 Caso ocorra erro de permissão de arquivos, como por exemplo o erro abaixo:
 
-`
+```
 rest-api-sinae    |   handleErrorFromBinding(ctx);
 rest-api-sinae    |   ^
 rest-api-sinae    |
@@ -19,16 +19,16 @@ rest-api-sinae    |   syscall: 'mkdir',
 rest-api-sinae    |   code: 'EACCES',
 rest-api-sinae    |   path: '/usr/uploads/experimentos/DQnqDI9TG/Placa_1_Int_3s/24h/cellprofiler/D02'
 rest-api-sinae    | }
-`
+```
 
 Isso significa que a pasta onde as imagens estão sendo geradas está sem premissão para gravação de arquivos. Para corrigir o problema basta executar o comando:
 
-`
+```
 sudo chown -R nome_do_usuario_linux:nome_do_usuario_linux caminho_do_arquivo
-`
+```
 
 No caso do erro acima o comando ficaria:
 
-`
+```
 sudo chown -R lab1:lab1 /usr/uploads/experimentos/DQnqDI9TG/Placa_1_Int_3s/
-`
+```
