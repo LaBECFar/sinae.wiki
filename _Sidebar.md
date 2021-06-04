@@ -32,4 +32,4 @@
 [Tipos de Metadado](/LaBECFar/sinae/wiki/API-Tipos-de-Metadado)<br>
 
 ## Operação
-[Erros Comuns]] (/LaBECFar/sinae/wiki/Erros-Comuns-e-Soluções)
+[Erros Comuns](/LaBECFar/sinae/wiki/Erros-Comuns-e-Soluções)
