@@ -2,6 +2,16 @@
 [Sobre o Projeto](/LaBECFar/sinae/wiki/)<br/>
 [Instalação](/LaBECFar/sinae/wiki/Instalação)
 
+## Rest API
+[Informações](/LaBECFar/sinae/wiki/API)<br>
+[Experimentos](/LaBECFar/sinae/wiki/API-Experimentos)<br>
+[Análises](/LaBECFar/sinae/wiki/API-Análises)<br>
+[Frames](/LaBECFar/sinae/wiki/API-Frames)<br>
+[Usuários](/LaBECFar/sinae/wiki/API-Usuarios)<br>
+[Configurações](/LaBECFar/sinae/wiki/API-Configura%C3%A7%C3%B5es)<br>
+[Tipos de Metadado](/LaBECFar/sinae/wiki/API-Tipos-de-Metadado)<br>
+[Placas](/LaBECFar/sinae/wiki/API-Placas)
+
 ## Aplicativo
 [Informações](/LaBECFar/sinae/wiki/Aplicativo-Android)<br>
 [Configurações](/LaBECFar/sinae/wiki/Configura%C3%A7%C3%B5es)<br>
@@ -21,15 +31,6 @@
 [Detalhes da Análise](/LaBECFar/sinae/wiki/WebClient-Detalhes-da-Análise)<br>
 [Usuários](/LaBECFar/sinae/wiki/WebClient-Usuários)<br>
 [Novo Usuário](/LaBECFar/sinae/wiki/WebClient-Novo-Usuário)<br>
-
-## Rest API
-[Informações](/LaBECFar/sinae/wiki/API)<br>
-[Experimentos](/LaBECFar/sinae/wiki/API-Experimentos)<br>
-[Análises](/LaBECFar/sinae/wiki/API-Análises)<br>
-[Frames](/LaBECFar/sinae/wiki/API-Frames)<br>
-[Usuários](/LaBECFar/sinae/wiki/API-Usuarios)<br>
-[Configurações](/LaBECFar/sinae/wiki/API-Configura%C3%A7%C3%B5es)<br>
-[Tipos de Metadado](/LaBECFar/sinae/wiki/API-Tipos-de-Metadado)<br>
 
 ## Operação
 [Erros Comuns](/LaBECFar/sinae/wiki/Erros-Comuns-e-Soluções)
