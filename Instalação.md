@@ -4,10 +4,14 @@
 
 [Configuração Servidor Linux](/LaBECFar/sinae/wiki/Configuração-do-Servidor-Linux) 
 
-## Baixar Arquivos
+### Baixar arquivos
 
 ```
 git clone https://github.com/LaBECFar/sinae.git sinae/
+```
+### Executar o arquivo build.sh
+```
+bash build.sh
 ```
 
 ## Android APP
@@ -23,7 +27,3 @@ Para instalar o aplicativo em um dispositivo móvel siga os passos abaixo:
 > 3. De permissão ao aplicativo usado para download do APK (Ex: Google Chrome)
 * Faça o download do instalador ( [Clique aqui para baixar](/LaBECFar/sinae/raw/master/app/dist/sinae.apk) )
 * Execute o instalador e confirme a instalação
-
-## API
-
-## Web Client
