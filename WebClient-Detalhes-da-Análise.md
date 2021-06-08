@@ -1,4 +1,4 @@
-<img src="/anselmobattisti/sinae/raw/master/docs/web-client/analise-detalhes.png" alt="Tela de Detalhes da Análise">
+<kbd><img src="/anselmobattisti/sinae/raw/master/docs/web-client/analise-detalhes.png" alt="Tela de Detalhes da Análise"></kbd>
 
 ## Detalhes
 |Label|Descrição|
@@ -6,6 +6,7 @@
 |Data Coleta|Dia em que o vídeo da análise foi gravado|
 |Tempo|Momento de criação da análise relativo ao inicio do experimento|
 |Placa|Identificação da placa em que a análise foi feita|
+|Intervalo|Tempo em milissegundos entre um frame e o próximo|
 |Total de Frames|Número de frames extraídos do vídeo|
 |Frames já Processados|Número de frames que já tiveram seus poços extraídos|
 
@@ -21,6 +22,12 @@ Inicia o download de todos os poços já extraídos. Habilitado após extração
 
 ### Exportar CSV
 Inicia o download do arquivo CSV com as informações usadas no CellProfiller. Habilitado após extração de poços de todos os quadrantes.
+
+### Processar Motilidade
+Inicia o processamento de motilidade dos poços, e quando esse processamento é concluído é possível baixar os resultados.
+
+### Baixar resultados
+Inicia o download do arquivo .zip com os resultados de motilidade da análise.
 
 ### Voltar
 Encaminha o usuário para a tela de listagem de [Análises](/LaBECFar/sinae/wiki/WebClient-Análises).
