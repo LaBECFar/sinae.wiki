@@ -1,10 +1,10 @@
-<img src="/anselmobattisti/sinae/blob/master/docs/web-client/experimento-novo.png" alt="Novo Experimento">
+<kbd><img src="/anselmobattisti/sinae/blob/master/docs/web-client/experimento-novo.png" alt="Novo Experimento"></kbd>
 
 ## Formulário
 |Campo|Descrição|
 |---|---|
-|Código|Código único do experimento|
 |Label|Título para facilitar identificação do experimento|
+|Código|Código único do experimento gerado automaticamente|
 
 ## Ações
 ### Salvar
