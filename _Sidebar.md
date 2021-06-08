@@ -31,6 +31,8 @@
 [Detalhes da Análise](/LaBECFar/sinae/wiki/WebClient-Detalhes-da-Análise)<br>
 [Usuários](/LaBECFar/sinae/wiki/WebClient-Usuários)<br>
 [Novo Usuário](/LaBECFar/sinae/wiki/WebClient-Novo-Usuário)<br>
+[Placas](/LaBECFar/sinae/wiki/WebClient-Placas)<br>
+[Nova Placa](/LaBECFar/sinae/wiki/WebClient-Nova-Placa)<br>
 
 ## Operação
 [Erros Comuns](/LaBECFar/sinae/wiki/Erros-Comuns-e-Soluções)
