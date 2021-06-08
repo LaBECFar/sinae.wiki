@@ -4,3 +4,5 @@ O projeto foi feito com o intuito de facilitar e agilizar o processo de pesquisa
 [API](/LaBECFar/sinae/wiki/API)<br>
 [Cliente Web](/LaBECFar/sinae/wiki/Cliente-Web)<br>
 [Aplicativo Android](/LaBECFar/sinae/wiki/Aplicativo-Android)<br>
+
+<img src="/anselmobattisti/sinae/blob/master/docs/web-client/home.png" alt="Dashboard">
