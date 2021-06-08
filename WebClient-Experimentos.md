@@ -1,4 +1,4 @@
-<img src="/anselmobattisti/sinae/blob/master/docs/web-client/experimentos.png" alt="Listagem de Experimentos">
+<kbd><img src="/anselmobattisti/sinae/blob/master/docs/web-client/experimentos.png" alt="Listagem de Experimentos"></kbd>
 
 ## Listagem
 Nessa tela são exibidos todos os experimentos criados pelo usuário.
@@ -6,6 +6,7 @@ Nessa tela são exibidos todos os experimentos criados pelo usuário.
 |Campo|Descrição|
 |---|---|
 |Data Experimento|Dia em que o experimento foi criado|
+|Criador|Usuário que criou o experimento|
 |Código|Código único de cada experimento|
 |Identificador|Título para facilitar identificação dos experimentos|
 
