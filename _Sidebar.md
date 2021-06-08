@@ -1,4 +1,4 @@
-# SINAE
+## SchistoSPro
 [Sobre o Projeto](/LaBECFar/sinae/wiki/)<br/>
 [Instalação](/LaBECFar/sinae/wiki/Instalação)
 
