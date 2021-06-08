@@ -1,4 +1,4 @@
-<img src="/anselmobattisti/sinae/blob/master/docs/web-client/usuario-novo.png" alt="Novo Usuário">
+<kbd><img src="/anselmobattisti/sinae/blob/master/docs/web-client/usuario-novo.png" alt="Novo Usuário"></kbd>
 
 ## Formulário
 |Campo|Descrição|
