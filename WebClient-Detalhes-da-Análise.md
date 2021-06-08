@@ -14,6 +14,8 @@
 ### Extrair Poços
 Encaminha o usuário para iniciar a extração de poços de um quadrante, onde o usuário deve informar a localização dos poços de cada quadrante.
 
+<kbd><img src="/anselmobattisti/sinae/raw/master/docs/web-client/analise-extrair-pocos.png" alt="Tela de Extração de poços da Análise"></kbd>
+
 ### Download de Frames
 Inicia o download de todos os frames. Habilitado após upload dos frames pelo aplicativo móvel.
 
