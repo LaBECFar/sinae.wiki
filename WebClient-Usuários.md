@@ -1,4 +1,4 @@
-<img src="/LaBECFar/sinae/blob/master/docs/web-client/usuarios.png" alt="Listagem de usuários">
+<kbd><img src="/LaBECFar/sinae/blob/master/docs/web-client/usuarios.png" alt="Listagem de usuários"></kbd>
 
 ## Listagem
 Nessa tela são exibidos todos os usuários cadastrados no sistema.
