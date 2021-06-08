@@ -35,6 +35,7 @@
 [Nova Placa](/LaBECFar/sinae/wiki/WebClient-Nova-Placa)<br>
 [Tipos de Metadado](/LaBECFar/sinae/wiki/WebClient-Tipos-de-Metadado)<br>
 [Metadados](/LaBECFar/sinae/wiki/WebClient-Metadados)<br>
+[Configurações](/LaBECFar/sinae/wiki/WebClient-Configurações)<br>
 
 ## Operação
 [Erros Comuns](/LaBECFar/sinae/wiki/Erros-Comuns-e-Soluções)
